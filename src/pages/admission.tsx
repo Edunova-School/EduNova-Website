@@ -1,7 +1,6 @@
 import { useState} from 'react';
 import library from '../assets/library.webp';
 import { ChevronDown } from 'lucide-react';
-
 const options = [
   {
     pathway: 'Undergraduate',

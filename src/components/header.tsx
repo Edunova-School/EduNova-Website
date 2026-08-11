@@ -27,9 +27,7 @@ export default function Header() {
             })}
           </nav>
           <div className='hidden md:flex items-center gap-3 lg:gap-6'>
-            <Link to='/portal' className='bg-[#1E3A8A] text-xs lg:text-sm font-medium text-white/90 px-3 py-2 lg:px-4 lg:py-2.5 rounded-sm hover:-translate-y-[2px] hover:shadow-sm transition-all duration-300 whitespace-nowrap'>
-              Portal login
-            </Link>
+            <a href="https://edu-nova-portal.vercel.app/" className='bg-[#1E3A8A] text-xs lg:text-sm font-medium text-white/90 px-3 py-2 lg:px-4 lg:py-2.5 rounded-sm hover:-translate-y-[2px] hover:shadow-sm transition-all duration-300 whitespace-nowrap'>Portal login</a>
             <Link to='/apply' className='bg-[#B8901F] text-[#1E3A8A] text-xs lg:text-sm font-semibold px-3 py-2 lg:px-4 lg:py-2.5 rounded-sm transition-all duration-300 hover:-translate-y-[2px] hover:shadow-sm whitespace-nowrap'>
               Apply now
             </Link>
