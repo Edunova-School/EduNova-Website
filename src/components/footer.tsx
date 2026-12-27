@@ -59,13 +59,13 @@ export default function Footer() {
                 <p className="text-white/70 text-sm hidden md:inline lg:inline">EduNova University is committed to advancing education, innovation, and community development. We foster an inclusive environment where diverse perspectives are valued, and we work in partnership with our local and global communities to create lasting social impact.</p>
                 <div className="flex items-center justify-center flex-col gap-1">
                     <div className="flex gap-2">
-                        <a href="#" aria-label="Instagram" className="text-white hover:bg-[#d5ba6e] hover:text-black p-1 rounded-full transition-colors">
+                        <a href="https://www.instagram.com/eadwyne02/" aria-label="Instagram" className="text-white hover:bg-[#d5ba6e] hover:text-black p-1 rounded-full transition-colors">
                             <FaInstagram size={20} />
                         </a>
-                        <a href="#" aria-label="X (Twitter)" className="p-1 text-white hover:bg-[#d5ba6e] hover:text-black rounded-full transition-colors">
+                        <a href="https://www.x.com/eadwyne02/" aria-label="X (Twitter)" className="p-1 text-white hover:bg-[#d5ba6e] hover:text-black rounded-full transition-colors">
                             <FaXTwitter size={20} />
                         </a>
-                        <a href="#" aria-label="Facebook" className=" p-1 text-white hover:bg-[#d5ba6e] hover:text-black rounded-full transition-colors">
+                        <a href="https://www.facebook.com/edwin.adeyi.5" aria-label="Facebook" className=" p-1 text-white hover:bg-[#d5ba6e] hover:text-black rounded-full transition-colors">
                             <FaFacebook size={20} />
                         </a>
                         <a href="#" aria-label="LinkedIn" className="p-1 text-white hover:bg-[#d5ba6e] hover:text-black rounded-full transition-colors">
@@ -81,7 +81,14 @@ export default function Footer() {
         </div>
         <div className="relative hidden lg:inline">
             <svg width="250" height="300" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
-  <path d="M5 12.5L9.5 17L19 6" stroke="#B8901F" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" className="opacity-15"/>
+  <path
+  d="M5 12.5L9.5 17L19 6"
+  stroke="#B8901F"
+  strokeWidth="5"
+  strokeLinecap="round"
+  strokeLinejoin="round"
+  className="opacity-15"
+/>
 </svg>
             <div className="absolute inset-0 flex flex-col  justify-center">
                 <h3 className=" font-mono text-white/90 text-5xl text-center">WHERE IDEAS BECOME</h3>

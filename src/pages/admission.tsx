@@ -35,12 +35,12 @@ const processSteps = [
 ];
 
 const importantDates = [
-  { event: 'Applications Open', date: 'January 15, 2026' },
-  { event: 'Priority Deadline', date: 'March 31, 2026' },
-  { event: 'Regular Deadline', date: 'June 30, 2026' },
-  { event: 'Admission Decisions', date: 'July 20, 2026' },
-  { event: 'Student Registration', date: 'August 18–22, 2026' },
-  { event: 'Orientation', date: 'August 25, 2026' },
+  { event: 'Applications Open', date: 'December 28, 2026' },
+  { event: 'Priority Deadline', date: 'January 31, 2027' },
+  { event: 'Regular Deadline', date: 'February 10, 2027' },
+  { event: 'Admission Decisions', date: 'February 20, 2027' },
+  { event: 'Student Registration', date: 'March 18–22, 2027' },
+  { event: 'Orientation', date: 'April 25, 2027' },
 ];
 
 const faqs = [
@@ -66,8 +66,8 @@ export default function Admission() {
           <h2 className='font-serif text-white text-4xl md:text-6xl font-semibold leading-tight max-w-2xl'>Admissions 2026/2027</h2>
           <p className='font-sans text-white/75 text-base md:text-lg mt-5 max-w-xl leading-relaxed'>Begin your journey at EduNova University and join a community of innovators, researchers, and future leaders.</p>
           <div className='flex gap-3'>
-            <a href='#' className='bg-[#B8901F] text-[#1E3A8A] font-semibold text-sm px-6 py-3 rounded-2xl mt-8 transition-all duration-300 ease-out hover:-translate-y-[2px] hover:shadow-lg'>Apply Now</a>
-            <a href='#' className='bg-white/10 border border-white/30 text-white font-semibold text-sm px-6 py-3 rounded-2xl mt-8 transition-all duration-300 ease-out hover:-translate-y-[2px] hover:bg-white/20'>Download Prospectus</a>
+            <a href='https://edu-nova-admission-8dg7.vercel.app/' className='bg-[#B8901F] text-[#1E3A8A] font-semibold text-sm px-6 py-3 rounded-2xl mt-8 transition-all duration-300 ease-out hover:-translate-y-[2px] hover:shadow-lg'>Apply Now</a>
+            <a href="/EduNova_Admission_Prospectus_2027.pdf" download="EduNova_Admission_Prospectus_2027.pdf" className="bg-white/10 border border-white/30 text-white font-semibold text-sm px-6 py-3 rounded-2xl mt-8 transition-all duration-300 ease-out hover:-translate-y-[2px] hover:bg-white/20"> Download Prospectus </a>
           </div>
         </div>
       </div>

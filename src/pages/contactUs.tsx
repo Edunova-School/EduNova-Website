@@ -14,8 +14,8 @@ const contactCards = [
     title: 'Phone',
     lines: [],
     groups: [
-      { label: 'General Enquiries', value: '+234 (0) 201 234 5678', href: 'tel:+2342012345678' },
-      { label: 'Admissions Office', value: '+234 (0) 201 234 5679', href: 'tel:+2342012345679' },
+      { label: 'General Enquiries', value: '+234 (0) 905 287 0113', href: 'tel:+2349052870113' },
+      { label: 'Admissions Office', value: '+234 (0) 905 287 0113', href: 'tel:+2349052870113' },
     ],
   },
   {
@@ -23,9 +23,9 @@ const contactCards = [
     title: 'Email',
     lines: [],
     groups: [
-      { label: 'General Enquiries', value: 'info@edunova.edu.ng', href: 'mailto:info@edunova.edu.ng' },
-      { label: 'Admissions', value: 'admissions@edunova.edu.ng', href: 'mailto:admissions@edunova.edu.ng' },
-      { label: 'Support', value: 'support@edunova.edu.ng', href: 'mailto:support@edunova.edu.ng' },
+      { label: 'General Enquiries', value: 'info@edunova.edu.ng', href: 'mailto:adeyieddieuel@gmail.com' },
+      { label: 'Admissions', value: 'admissions@edunova.edu.ng', href: 'mailto:adeyieddieuel@gmail.com' },
+      { label: 'Support', value: 'support@edunova.edu.ng', href: 'mailto:sadeyieddieuel@gmail.com' },
     ],
   },
   {
@@ -186,14 +186,14 @@ export default function Contact() {
                 <ShieldAlert size={18} className='text-[#B8901F] flex-shrink-0' />
                 <div>
                   <p className='font-mono text-[10px] tracking-wide uppercase text-black/40'>Campus Security</p>
-                  <p className='font-sans text-sm text-black/80'>+234 (0) 201 234 5600</p>
+                  <p className='font-sans text-sm text-black/80'>+234 (0) 905 287 0113</p>
                 </div>
               </a>
               <a href='tel:+2342012345601' className='flex items-center gap-3 bg-white rounded-xl px-5 py-3.5 hover:bg-white/70 transition-colors'>
                 <Phone size={18} className='text-[#B8901F] flex-shrink-0' />
                 <div>
                   <p className='font-mono text-[10px] tracking-wide uppercase text-black/40'>Medical Centre</p>
-                  <p className='font-sans text-sm text-black/80'>+234 (0) 201 234 5601</p>
+                  <p className='font-sans text-sm text-black/80'>+234 (0) 905 287 0113</p>
                 </div>
               </a>
             </div>

@@ -8,6 +8,12 @@ import Admission from "./pages/admission";
 import About from "./pages/about";
 import Contact from "./pages/contactUs";
 import PortalLogin from "./pages/PortalLogin";
+
+import News from "./pages/News";
+import NewsDetails from "./pages/NewsDetails";
+import Events from "./pages/Events";
+import EventDetails from "./pages/EventDetails";
+// import ProgramDetails from "./pages/ProgramDetails";
 function App(){
   
  return (
@@ -20,6 +26,12 @@ function App(){
         <Route path="/about" element= {<About />}></Route>
         <Route path="/contact" element={<Contact />}></Route>
         <Route path="/portal" element={<PortalLogin />}></Route>
+        <Route path="/news" element={<News />} />
+        <Route path="/news/:slug" element={<NewsDetails />} />
+        <Route path="/events" element={<Events />} />
+        <Route path="/events/:slug" element={<EventDetails />} />
+        {/* <Route path="/programs/:category" element={<ProgramDetails />} />
+        <Route path="/programs/:category/:faculty" element={<ProgramDetails />} /> */}
       </Routes>
       <Footer />
     </div>
