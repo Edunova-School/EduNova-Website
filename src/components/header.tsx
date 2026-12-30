@@ -235,13 +235,13 @@ export default function Header() {
                 Portal login
               </button>
 
-              <button
-                type="button"
-                onClick={openLaunchPopup}
-                className="bg-[#B8901F] text-[#1E3A8A] text-xs lg:text-sm font-semibold px-3 py-2 lg:px-4 lg:py-2.5 rounded-sm transition-all duration-300 hover:-translate-y-[2px] hover:shadow-sm whitespace-nowrap"
-              >
-                Apply now
-              </button>
+              <a
+              href="https://edu-nova-admission-8dg7.vercel.app/"
+              onClick={() => setIsOpen(false)}
+              className="bg-[#B8901F] text-[#1E3A8A] text-md font-semibold text-center w-full px-3 py-2.5 rounded-sm transition-all duration-300 hover:-translate-y-[2px] hover:shadow-sm"
+            >
+              Apply now
+            </a>
             </div>
 
             {/* Mobile menu button */}
@@ -308,13 +308,13 @@ export default function Header() {
                 Portal login
               </button>
 
-              <button
-                type="button"
-                onClick={openLaunchPopup}
-                className="bg-[#B8901F] text-[#1E3A8A] text-md font-semibold text-center w-full px-3 py-2.5 rounded-sm transition-all duration-300 hover:-translate-y-[2px] hover:shadow-sm"
-              >
-                Apply now
-              </button>
+               <a
+              href="https://edu-nova-admission-8dg7.vercel.app/"
+              onClick={() => setIsOpen(false)}
+              className="bg-[#B8901F] text-[#1E3A8A] text-md font-semibold text-center w-full px-3 py-2.5 rounded-sm transition-all duration-300 hover:-translate-y-[2px] hover:shadow-sm"
+            >
+              Apply now
+            </a>
             </div>
           </nav>
         )}
